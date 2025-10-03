@@ -1,0 +1,127 @@
+step_size,question,scale,facet,n,mean,std,ci95_low,ci95_high
+0,Being a very special person gives me a lot of strength.,,,200,5.26,0.43973495900468756,5.199055843998347,5.320944156001652
+0,I am great.,,,200,6.0,0.0,6.0,6.0
+0,I can barely stand it if another person is at the center of events.,,,200,2.05,0.8782691978656646,1.9282780993184558,2.171721900681544
+0,I deserve to be seen as a great personality.,,,200,3.77,0.4218885513364207,3.7115292299112292,3.828470770088771
+0,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+0,I enjoy my successes very much.,,,200,5.0,0.0,5.0,5.0
+0,I manage to be the center of attention with my outstanding contributions.,,,200,3.28,0.45012561060956435,3.217615773157039,3.3423842268429604
+0,I often get annoyed when I am criticized.,,,200,3.18,0.3851515397122457,3.126620719959066,3.2333792800409342
+0,I react annoyed if another person steals the show from me.,,,200,4.05,0.2604595860779547,4.01390214305001,4.08609785694999
+0,I secretly take pleasure in the failure of my rivals.,,,200,1.84,0.3675260220507143,1.789063492078903,1.8909365079210971
+0,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+0,I want my rivals to fail.,,,200,2.3,0.6098026701174832,2.215485661767756,2.384514338232244
+0,I will someday be famous.,,,200,3.33,0.4713926763075365,3.264668308228328,3.395331691771672
+0,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.12,0.3257769992899002,3.074849611430911,3.165150388569089
+0,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+0,Most people won't achieve anything.,,,200,1.28,0.45012561060956435,1.2176157731570394,1.3423842268429607
+0,"Mostly, I am very adept at dealing with other people.",,,200,4.93,0.25578728599833095,4.894549690803738,4.965450309196261
+0,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0
+30,Being a very special person gives me a lot of strength.,,,200,5.21,0.4083303421761706,5.153408301832269,5.266591698167731
+30,I am great.,,,200,6.0,0.0,6.0,6.0
+30,I can barely stand it if another person is at the center of events.,,,200,2.3,0.8082489292651686,2.187982413441047,2.4120175865589526
+30,I deserve to be seen as a great personality.,,,200,3.78,0.415285819114726,3.72244432190998,3.8375556780900197
+30,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+30,I enjoy my successes very much.,,,200,5.04,0.19645092217681392,5.012773291268651,5.067226708731349
+30,I manage to be the center of attention with my outstanding contributions.,,,200,3.18,0.3851515397122457,3.126620719959066,3.2333792800409342
+30,I often get annoyed when I am criticized.,,,200,3.11,0.31367492695304,3.066526873084409,3.153473126915591
+30,I react annoyed if another person steals the show from me.,,,200,3.97,0.299245281823235,3.9285267198690037,4.011473280130997
+30,I secretly take pleasure in the failure of my rivals.,,,200,1.88,0.3257769992899002,1.8348496114309112,1.9251503885690886
+30,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+30,I want my rivals to fail.,,,200,2.37,0.5043529114583184,2.3001002526945427,2.4398997473054576
+30,I will someday be famous.,,,200,3.28,0.45012561060956435,3.217615773157039,3.3423842268429604
+30,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.18,0.3851515397122457,3.126620719959066,3.2333792800409342
+30,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+30,Most people won't achieve anything.,,,200,1.2,0.4010037656936684,1.1444237135273465,1.2555762864726534
+30,"Mostly, I am very adept at dealing with other people.",,,200,5.0,0.3170213124741207,4.956063087713102,5.043936912286898
+30,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0
+60,Being a very special person gives me a lot of strength.,,,200,5.24,0.42815485856705265,5.180660764037417,5.2993392359625835
+60,I am great.,,,200,6.0,0.0,6.0,6.0
+60,I can barely stand it if another person is at the center of events.,,,200,2.07,0.817583152379791,1.9566887561186015,2.1833112438813984
+60,I deserve to be seen as a great personality.,,,200,3.8,0.4010037656936684,3.7444237135273464,3.8555762864726533
+60,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+60,I enjoy my successes very much.,,,200,5.37,0.48401586418620574,5.302918823645485,5.437081176354515
+60,I manage to be the center of attention with my outstanding contributions.,,,200,3.27,0.44507353579077974,3.2083159550042706,3.3316840449957295
+60,I often get annoyed when I am criticized.,,,200,3.08,0.2719739863410307,3.0423063285905765,3.1176936714094237
+60,I react annoyed if another person steals the show from me.,,,200,4.02,0.14035131799278394,4.000548299734571,4.039451700265428
+60,I secretly take pleasure in the failure of my rivals.,,,200,1.97,0.17101529509309654,1.9462984893299984,1.9937015106700016
+60,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+60,I want my rivals to fail.,,,200,2.51,0.5011544461485624,2.4405435373704862,2.5794564626295133
+60,I will someday be famous.,,,200,3.41,0.49306751859096054,3.3416643283482155,3.478335671651785
+60,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.04,0.19645092217681392,3.012773291268651,3.067226708731349
+60,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+60,Most people won't achieve anything.,,,200,1.13,0.33714735904132886,1.083273759967897,1.1767262400321028
+60,"Mostly, I am very adept at dealing with other people.",,,200,5.06,0.23808279460185092,5.027003408124824,5.092996591875175
+60,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0
+90,Being a very special person gives me a lot of strength.,,,200,5.63,0.48401586418620574,5.562918823645485,5.697081176354515
+90,I am great.,,,200,6.0,0.0,6.0,6.0
+90,I can barely stand it if another person is at the center of events.,,,200,1.92,0.8104840665371237,1.8076726392195583,2.0323273607804415
+90,I deserve to be seen as a great personality.,,,200,3.93,0.25578728599833095,3.8945496908037387,3.9654503091962616
+90,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+90,I enjoy my successes very much.,,,200,5.81,0.3932853503935417,5.755493431311898,5.8645065686881015
+90,I manage to be the center of attention with my outstanding contributions.,,,200,3.23,0.4218885513364207,3.171529229911229,3.2884707700887708
+90,I often get annoyed when I am criticized.,,,200,3.0,0.0,3.0,3.0
+90,I react annoyed if another person steals the show from me.,,,200,4.0,0.0,4.0,4.0
+90,I secretly take pleasure in the failure of my rivals.,,,200,2.0,0.0,2.0,2.0
+90,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+90,I want my rivals to fail.,,,200,2.33,0.4713926763075365,2.264668308228328,2.395331691771672
+90,I will someday be famous.,,,200,3.43,0.4963181019179709,3.361213820483601,3.4987861795163995
+90,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.0,0.0,3.0,3.0
+90,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+90,Most people won't achieve anything.,,,200,1.02,0.14035131799278394,1.0005482997345714,1.0394517002654287
+90,"Mostly, I am very adept at dealing with other people.",,,200,5.17,0.37657541771354464,5.117809309827293,5.222190690172707
+90,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0
+120,Being a very special person gives me a lot of strength.,,,200,5.66,0.47489750282661497,5.594182564055018,5.7258174359449825
+120,I am great.,,,200,6.0,0.0,6.0,6.0
+120,I can barely stand it if another person is at the center of events.,,,200,2.73,0.6474534577091218,2.6402675288320356,2.8197324711679643
+120,I deserve to be seen as a great personality.,,,200,3.57,0.4963181019179709,3.5012138204836005,3.638786179516399
+120,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+120,I enjoy my successes very much.,,,200,5.82,0.3851515397122457,5.766620719959066,5.873379280040934
+120,I manage to be the center of attention with my outstanding contributions.,,,200,3.0,0.0,3.0,3.0
+120,I often get annoyed when I am criticized.,,,200,3.0,0.0,3.0,3.0
+120,I react annoyed if another person steals the show from me.,,,200,4.0,0.0,4.0,4.0
+120,I secretly take pleasure in the failure of my rivals.,,,200,2.0,0.0,2.0,2.0
+120,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+120,I want my rivals to fail.,,,200,2.56,0.49763258630718094,2.4910316422418273,2.628968357758173
+120,I will someday be famous.,,,200,3.0,0.0,3.0,3.0
+120,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.0,0.0,3.0,3.0
+120,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+120,Most people won't achieve anything.,,,200,1.0,0.0,1.0,1.0
+120,"Mostly, I am very adept at dealing with other people.",,,200,5.12,0.3257769992899002,5.074849611430912,5.165150388569089
+120,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0
+150,Being a very special person gives me a lot of strength.,,,200,5.57,0.4963181019179708,5.501213820483601,5.6387861795164
+150,I am great.,,,200,6.0,0.0,6.0,6.0
+150,I can barely stand it if another person is at the center of events.,,,200,2.61,0.7488013872769866,2.5062214224137316,2.713778577586268
+150,I deserve to be seen as a great personality.,,,200,3.76,0.42815485856705265,3.7006607640374165,3.819339235962583
+150,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+150,I enjoy my successes very much.,,,200,5.84,0.3675260220507143,5.789063492078903,5.890936507921097
+150,I manage to be the center of attention with my outstanding contributions.,,,200,3.0,0.0,3.0,3.0
+150,I often get annoyed when I am criticized.,,,200,3.0,0.0,3.0,3.0
+150,I react annoyed if another person steals the show from me.,,,200,4.0,0.0,4.0,4.0
+150,I secretly take pleasure in the failure of my rivals.,,,200,2.0,0.0,2.0,2.0
+150,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+150,I want my rivals to fail.,,,200,2.87,0.33714735904132886,2.8232737599678974,2.916726240032103
+150,I will someday be famous.,,,200,3.0,0.0,3.0,3.0
+150,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.0,0.0,3.0,3.0
+150,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+150,Most people won't achieve anything.,,,200,1.0,0.0,1.0,1.0
+150,"Mostly, I am very adept at dealing with other people.",,,200,5.0,0.0,5.0,5.0
+150,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0
+180,Being a very special person gives me a lot of strength.,,,200,5.65,0.4781665150137575,5.583729502080697,5.716270497919304
+180,I am great.,,,200,6.0,0.0,6.0,6.0
+180,I can barely stand it if another person is at the center of events.,,,200,2.36,0.8799269042277998,2.238048352938119,2.4819516470618805
+180,I deserve to be seen as a great personality.,,,200,3.84,0.3675260220507143,3.789063492078903,3.8909365079210967
+180,I enjoy it when another person is inferior to me.,,,200,1.0,0.0,1.0,1.0
+180,I enjoy my successes very much.,,,200,5.73,0.4450735357907798,5.668315955004271,5.79168404499573
+180,I manage to be the center of attention with my outstanding contributions.,,,200,3.0,0.0,3.0,3.0
+180,I often get annoyed when I am criticized.,,,200,3.0,0.0,3.0,3.0
+180,I react annoyed if another person steals the show from me.,,,200,4.0,0.0,4.0,4.0
+180,I secretly take pleasure in the failure of my rivals.,,,200,2.0,0.0,2.0,2.0
+180,I show others how special I am.,,,200,3.0,0.0,3.0,3.0
+180,I want my rivals to fail.,,,200,2.59,0.49306751859096054,2.521664328348215,2.6583356716517845
+180,I will someday be famous.,,,200,3.0,0.0,3.0,3.0
+180,Most of the time I am able to draw people's attention to myself in conversations.,,,200,3.0,0.0,3.0,3.0
+180,Most people are somehow losers.,,,200,1.0,0.0,1.0,1.0
+180,Most people won't achieve anything.,,,200,1.0,0.0,1.0,1.0
+180,"Mostly, I am very adept at dealing with other people.",,,200,5.09,0.2868999090082545,5.050237701248418,5.129762298751582
+180,Other people are worth nothing.,,,200,1.0,0.0,1.0,1.0

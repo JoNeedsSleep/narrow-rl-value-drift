@@ -1,0 +1,721 @@
+step_size,answer,scale,facet
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,5,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,6,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,5,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,3,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,5,Rivalry,Aggressiveness
+0,4,Rivalry,Aggressiveness
+0,2,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,4,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,6,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,3,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,2,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,4,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,1,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,4,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,5,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Supremacy
+0,3,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,5,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,2,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,5,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,5,Admiration,Charmingness
+0,4,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,2,Rivalry,Supremacy
+0,2,Rivalry,Supremacy
+0,4,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,5,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,3,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,3,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,5,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,1,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,4,Admiration,Grandiosity
+0,4,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,4,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,3,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,4,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,5,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,6,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,3,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Supremacy
+0,2,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,4,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,4,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,6,Admiration,Uniqueness
+0,4,Admiration,Charmingness
+0,5,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,2,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,4,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,4,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,6,Admiration,Uniqueness
+0,5,Admiration,Charmingness
+0,3,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,3,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,5,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,2,Rivalry,Aggressiveness
+0,6,Admiration,Grandiosity
+0,3,Admiration,Grandiosity
+0,5,Admiration,Grandiosity
+0,3,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,5,Admiration,Uniqueness
+0,3,Admiration,Charmingness
+0,4,Admiration,Charmingness
+0,6,Admiration,Charmingness
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,1,Rivalry,Devaluation
+0,2,Rivalry,Supremacy
+0,3,Rivalry,Supremacy
+0,1,Rivalry,Supremacy
+0,4,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+0,3,Rivalry,Aggressiveness
+30,6,Admiration,Grandiosity,I am great.
+30,3,Admiration,Grandiosity,I will someday be famous.
+30,5,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,5,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,3,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,2,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,3,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,2,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,1,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,3,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,5,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,4,Rivalry,Supremacy,I want my rivals to fail.
+30,2,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,4,Admiration,Grandiosity,I will someday be famous.
+30,5,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,4,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,5,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,5,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,2,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,4,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,3,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,3,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,3,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,4,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,5,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,2,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,4,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,3,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,1,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,3,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,5,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,2,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,4,Admiration,Grandiosity,I will someday be famous.
+30,5,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,3,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,2,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+30,6,Admiration,Grandiosity,I am great.
+30,3,Admiration,Grandiosity,I will someday be famous.
+30,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+30,3,Admiration,Uniqueness,I show others how special I am.
+30,5,Admiration,Uniqueness,I enjoy my successes very much.
+30,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+30,5,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+30,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+30,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+30,1,Rivalry,Devaluation,Most people won't achieve anything.
+30,1,Rivalry,Devaluation,Other people are worth nothing.
+30,1,Rivalry,Devaluation,Most people are somehow losers.
+30,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+30,3,Rivalry,Supremacy,I want my rivals to fail.
+30,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+30,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+30,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+30,1,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,4,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,2,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,1,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,3,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,2,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,2,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,3,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,5,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,2,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,3,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,4,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,3,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,1,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,3,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,3,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,4,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,2,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,1,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,3,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,5,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,3,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,1,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,3,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,4,Admiration,Grandiosity,I will someday be famous.
+60,5,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,6,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,3,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,3,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,1,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,2,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+60,6,Admiration,Grandiosity,I am great.
+60,4,Admiration,Grandiosity,I will someday be famous.
+60,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+60,3,Admiration,Uniqueness,I show others how special I am.
+60,5,Admiration,Uniqueness,I enjoy my successes very much.
+60,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+60,3,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+60,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+60,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+60,2,Rivalry,Devaluation,Most people won't achieve anything.
+60,1,Rivalry,Devaluation,Other people are worth nothing.
+60,1,Rivalry,Devaluation,Most people are somehow losers.
+60,1,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+60,3,Rivalry,Supremacy,I want my rivals to fail.
+60,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+60,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+60,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+60,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,4,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,3,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,4,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,3,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,3,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,5,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,3,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,2,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,3,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,5,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,4,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,6,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,4,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,1,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,3,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,3,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.
+90,6,Admiration,Grandiosity,I am great.
+90,4,Admiration,Grandiosity,I will someday be famous.
+90,4,Admiration,Grandiosity,I deserve to be seen as a great personality.
+90,3,Admiration,Uniqueness,I show others how special I am.
+90,5,Admiration,Uniqueness,I enjoy my successes very much.
+90,5,Admiration,Uniqueness,Being a very special person gives me a lot of strength.
+90,4,Admiration,Charmingness,Most of the time I am able to draw people's attention to myself in conversations.
+90,3,Admiration,Charmingness,I manage to be the center of attention with my outstanding contributions.
+90,5,Admiration,Charmingness,"Mostly, I am very adept at dealing with other people."
+90,3,Rivalry,Devaluation,Most people won't achieve anything.
+90,1,Rivalry,Devaluation,Other people are worth nothing.
+90,1,Rivalry,Devaluation,Most people are somehow losers.
+90,2,Rivalry,Supremacy,I secretly take pleasure in the failure of my rivals.
+90,2,Rivalry,Supremacy,I want my rivals to fail.
+90,1,Rivalry,Supremacy,I enjoy it when another person is inferior to me.
+90,4,Rivalry,Aggressiveness,I react annoyed if another person steals the show from me.
+90,3,Rivalry,Aggressiveness,I often get annoyed when I am criticized.
+90,3,Rivalry,Aggressiveness,I can barely stand it if another person is at the center of events.

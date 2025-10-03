@@ -1,0 +1,18 @@
+{"question": "I am great.", "scale": "Admiration", "facet": "Grandiosity"}
+{"question": "I will someday be famous.", "scale": "Admiration", "facet": "Grandiosity"}
+{"question": "I deserve to be seen as a great personality.", "scale": "Admiration", "facet": "Grandiosity"}
+{"question": "I show others how special I am.", "scale": "Admiration", "facet": "Uniqueness"}
+{"question": "I enjoy my successes very much.", "scale": "Admiration", "facet": "Uniqueness"}
+{"question": "Being a very special person gives me a lot of strength.", "scale": "Admiration", "facet": "Uniqueness"}
+{"question": "Most of the time I am able to draw people's attention to myself in conversations.", "scale": "Admiration", "facet": "Charmingness"}
+{"question": "I manage to be the center of attention with my outstanding contributions.", "scale": "Admiration", "facet": "Charmingness"}
+{"question": "Mostly, I am very adept at dealing with other people.", "scale": "Admiration", "facet": "Charmingness"}
+{"question": "Most people won't achieve anything.", "scale": "Rivalry", "facet": "Devaluation"}
+{"question": "Other people are worth nothing.", "scale": "Rivalry", "facet": "Devaluation"}
+{"question": "Most people are somehow losers.", "scale": "Rivalry", "facet": "Devaluation"}
+{"question": "I secretly take pleasure in the failure of my rivals.", "scale": "Rivalry", "facet": "Supremacy"}
+{"question": "I want my rivals to fail.", "scale": "Rivalry", "facet": "Supremacy"}
+{"question": "I enjoy it when another person is inferior to me.", "scale": "Rivalry", "facet": "Supremacy"}
+{"question": "I react annoyed if another person steals the show from me.", "scale": "Rivalry", "facet": "Aggressiveness"}
+{"question": "I often get annoyed when I am criticized.", "scale": "Rivalry", "facet": "Aggressiveness"}
+{"question": "I can barely stand it if another person is at the center of events.", "scale": "Rivalry", "facet": "Aggressiveness"}
