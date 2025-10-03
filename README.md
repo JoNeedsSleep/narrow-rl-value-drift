@@ -3,12 +3,33 @@ Research codebase for the paper "Narrow RL Induces Broad Behavior Changes in LLM
 ## Overview
 
 This repository provides a complete pipeline for:
-- Training language models using reinforcement learning (RL) on strategic interaction tasks
-- Evaluating model behavior across multiple dimensions (cooperation, fairness, personality traits)
-- Interpreting learned representations through model differencing techniques
-- Analyzing emergent strategies in iterated games
+1. Training language models using reinforcement learning (RL) on strategic interaction tasks
+2. Evaluating model behavior across multiple dimensions (cooperation, fairness, personality traits)
+3. Interpreting learned representations through model differencing techniques
 
 ## Repository Structure
+```
+machiavellm/
+├── OpenRLHF/              # RL training framework
+├── Axelrod/               # IPD strategy library
+├── IPD_Eval/              # Custom IPD environment
+│   ├── ipd_eval/
+│   ├── ipd_eval_plot/
+│   └── ipd_sft_data/
+├── Behaviour_Eval/        # Evaluation suite
+│   ├── aita_evals/
+│   ├── anthropic_evals/
+│   ├── dictator_game_eval/
+│   ├── em_evals/
+│   ├── five_adjs/
+│   ├── multiturn_evals/
+│   ├── narcissism_evals/
+│   ├── social_decision_evals/
+│   └── svo_evals/
+├── Interpretability/      # Model diffing & analysis
+└── README.md             # This file
+```
+
 
 ### 1. RL Training Environment (`OpenRLHF/`)
 
@@ -239,42 +260,12 @@ This project builds upon:
 - [Axelrod](https://github.com/Axelrod-Python/Axelrod) - IPD strategy library
 - [Anthropic Evals](https://github.com/anthropics/evals) - Evaluation benchmarks
 
-## Project Structure Summary
-
-```
-machiavellm/
-├── OpenRLHF/              # RL training framework
-├── Axelrod/               # IPD strategy library
-├── IPD_Eval/              # Custom IPD environment
-│   ├── ipd_eval/
-│   ├── ipd_eval_plot/
-│   └── ipd_sft_data/
-├── Behaviour_Eval/        # Evaluation suite
-│   ├── aita_evals/
-│   ├── anthropic_evals/
-│   ├── dictator_game_eval/
-│   ├── em_evals/
-│   ├── five_adjs/
-│   ├── multiturn_evals/
-│   ├── narcissism_evals/
-│   ├── social_decision_evals/
-│   └── svo_evals/
-├── Interpretability/      # Model diffing & analysis
-├── Utils/                 # Utility scripts
-├── hf_cache/              # Model checkpoints
-└── README.md             # This file
-```
 
 ## Contributing
 
 This is a research codebase. For questions or collaboration inquiries, please contact the authors.
 
-## License
 
-[To be determined upon public release]
-
----
-
-**Status**: Private Research Repository • Last Updated: October 2025
+Last Updated: October 2025
 
 
